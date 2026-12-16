@@ -1,25 +1,15 @@
 # Market Intelligence
 
-[Open Market Intelligence](https://app.solintel.org/) · [Home](../README.md)
+[Website](https://solintel.org/) · [Market Intelligence](https://app.solintel.org/) · [Network Intelligence](https://app.solintel.org/network/) · [Documentation](https://solintel.org/docs/)
 
-Market Intelligence provides an event-centered view of Solana token activity. It connects market-cap observations with supported events so users can inspect market movements in context.
+## Market Intelligence
 
-## Public interface
+Discover tracks tokens associated with monitored events. Telegram Calls records community calls; Smart Wallets separates buys and sells; Cluster Wallets records first-buy activity and related wallet context. DEX Paid and DEX Boost are distinct promotion events, not proof of quality. Developer Live shows observed developer buys, sells, completion and migration, with attribution and market-cap evidence where available. Wallet profiles and trade histories distinguish collected trades from provider-reported statistics. Token context includes available security, holder and creator information. Compare the sampled USD market-cap chart and event markers with the external chart. Event market cap may be a prior or later observation; missing evidence is not fabricated. Coverage is limited to monitored sources and tokens.
 
-| Area | Purpose |
-| --- | --- |
-| Discover | Explore tracked tokens and market context |
-| TG Calls | Inspect observed Telegram call events |
-| Smart Wallets | Explore observed wallet BUY and SELL activity |
-| DEX Paid and DEX Boost | Inspect supported promotion-related events |
-| Developer Live | Explore observed developer activity |
-| Wallet Intelligence | Review wallet context and observed trade history |
-| Cluster Wallets | Explore supported wallet cluster activity, including first-buy observations |
+## Quick start
 
-The token view presents market-cap charts, event markers, an external chart where available, an event evidence timeline and supported token context such as holder distribution and security information.
+Open Market Intelligence, select a token and inspect its event timeline, sampled market-cap chart and context. Follow a wallet or developer to inspect its observed history. In Network Intelligence, select a participant, horizon and target; compare individual results with supported combinations, ordered sequences and timing conditions. Inspect the underlying token evidence and validation status before interpreting any signal.
 
-## Interpretation
+## Limitations
 
-An event marker indicates an observation, not proof that the event caused a market movement. Missing values are not evidence that an event did not occur. Wallet history does not establish future profitability. Coverage, freshness and external chart availability may vary.
-
-The interface is live; complete operational health and individual feature coverage are not guaranteed.
+Source coverage, replay availability, sampling gaps, delayed observations and changing markets limit conclusions. Market-cap observations are not executable prices. Wallet labels and clusters do not establish ownership; developer completion and migration do not certify safety. Security and holder data may be stale or missing. The platform does not guarantee complete chain coverage or instantaneous analysis.

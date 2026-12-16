@@ -1,21 +1,11 @@
-# Public API roadmap
+# API roadmap
 
-[Home](../README.md) · [Official documentation](https://solintel.org/docs/)
+[Website](https://solintel.org/) · [Market Intelligence](https://app.solintel.org/) · [Network Intelligence](https://app.solintel.org/network/) · [Documentation](https://solintel.org/docs/)
 
-**Status: planned.** SOLINTEL intends to make selected intelligence capabilities available to external developers through a documented public API. No public developer API contract is announced in this repository.
+## API and roadmap
 
-## Potential scope
+Market and Network Intelligence have application read interfaces. A supported external developer API, authentication, quotas, versioned schemas and SDKs remain future work. Advanced AI training, inference and predictive products are not part of the current implementation. No release date or commercial access terms are announced.
 
-Subject to feasibility, data rights and operational readiness, future interfaces may cover token and market observations, historical chart data, supported market events, wallet activity, relationship summaries and validation evidence.
+## Architecture
 
-## Development priorities
-
-- Define supported resources and stable response contracts.
-- Establish access controls, rate limits and usage policies.
-- Document freshness, coverage, errors and versioning.
-- Evaluate operational reliability and permitted data redistribution.
-- Publish integration examples once the API is available.
-
-Endpoint URLs, authentication methods, pricing, quotas, SDKs and release dates are not committed. Existing application interfaces should not be treated as a supported public developer API.
-
-Advanced AI intelligence remains a separate future development direction. API availability does not imply that AI inference or predictive services are available.
+Collection records monitored events and market observations with time and provenance. Market Intelligence exposes current observations and evidence. A separate analytical layer derives participant and relationship outcomes, refreshes results incrementally, discovers patterns and maintains validation and signal records. Collection and analysis are distinct responsibilities; delayed updates and incomplete coverage can affect freshness. Public interfaces are read-oriented; internal implementation, credentials and storage are proprietary.

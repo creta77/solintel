@@ -1,33 +1,15 @@
-# Platform architecture
+# Architecture
 
-[Home](../README.md)
+[Website](https://solintel.org/) · [Market Intelligence](https://app.solintel.org/) · [Network Intelligence](https://app.solintel.org/network/) · [Documentation](https://solintel.org/docs/)
 
-SOLINTEL organizes market observations into an evidence-oriented intelligence workflow. The following is a conceptual product architecture, not an implementation diagram.
+## Architecture
 
-```mermaid
-flowchart TD
-    A[Live market observations] --> B[Market Intelligence]
-    A --> C[Network Intelligence]
-    C --> D[Forward validation]
-    D --> E[Signal delivery]
-    B -. future integration .-> F[Public API]
-    C -. future integration .-> F
-    D -. future development .-> G[Advanced AI intelligence]
-```
+Collection records monitored events and market observations with time and provenance. Market Intelligence exposes current observations and evidence. A separate analytical layer derives participant and relationship outcomes, refreshes results incrementally, discovers patterns and maintains validation and signal records. Collection and analysis are distinct responsibilities; delayed updates and incomplete coverage can affect freshness. Public interfaces are read-oriented; internal implementation, credentials and storage are proprietary.
 
-## Layers
+## Quick start
 
-| Layer | Purpose |
-| --- | --- |
-| Collection | Observe supported market and participant events |
-| Market Intelligence | Present token context and event evidence |
-| Network Intelligence | Explore relationships, combinations and timing |
-| Forward validation | Evaluate discovered patterns on later observations |
-| Signal delivery | Surface eligible pattern occurrences; availability not independently verified |
-| Public API and AI | Future development directions |
+Open Market Intelligence, select a token and inspect its event timeline, sampled market-cap chart and context. Follow a wallet or developer to inspect its observed history. In Network Intelligence, select a participant, horizon and target; compare individual results with supported combinations, ordered sequences and timing conditions. Inspect the underlying token evidence and validation status before interpreting any signal.
 
-## Design principles
+## Limitations
 
-Preserve event context, distinguish observations from interpretations, expose evidence limitations, and separate discovery from independent evaluation. Coverage and freshness depend on available observations. The diagram does not imply that every event is captured or every relationship is predictive.
-
-Internal implementation, infrastructure and data structures are outside the scope of this public documentation.
+Source coverage, replay availability, sampling gaps, delayed observations and changing markets limit conclusions. Market-cap observations are not executable prices. Wallet labels and clusters do not establish ownership; developer completion and migration do not certify safety. Security and holder data may be stale or missing. The platform does not guarantee complete chain coverage or instantaneous analysis.
