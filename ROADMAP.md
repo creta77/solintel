@@ -6,7 +6,7 @@ Market Intelligence and Network Intelligence are deployed.
 
 ## Implemented, operational status conditional
 
-Forward candidate evaluation, operator-controlled signals and optional notification delivery.
+Forward candidate evaluation, automatic Top 3 pattern selection and hourly active-set updates when enabled, manual activation when automation is disabled, and optional notification delivery.
 
 ## Planned
 

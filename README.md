@@ -20,7 +20,7 @@ Retrospective validation freezes candidates from an earlier chronological popula
 
 ## Signal engine
 
-The implementation supports operator-controlled activation of eligible patterns and an optional automatic selection mode. A new matching formation can enter a pending state while entry evidence is checked. Stale detections, missing entry or withdrawn evidence are distinguished from actionable records. Signal outcomes are tracked separately from discovery and validation. Optional Telegram delivery is implemented but requires configuration and activation; current delivery and automatic selection status are not established by the source archive. No trade execution is provided.
+SOLINTEL supports automatic Top 3 pattern selection and activation. When enabled, the engine reevaluates eligible out-of-sample patterns on an hourly schedule and updates the active set automatically, selecting up to three patterns that satisfy configured validation criteria. Manual activation remains available when automation is disabled. A new matching formation can enter a pending state while entry evidence is checked. Stale detections, missing entry or withdrawn evidence are distinguished from actionable records. Signal outcomes are tracked separately from discovery and validation. Optional Telegram delivery is implemented but requires configuration and activation; live notification delivery requires separate operational verification. No trade execution is provided.
 
 ## API and roadmap
 
