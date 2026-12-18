@@ -1,5 +1,13 @@
 # Changelog
 
+## December 18, 2026 — Adaptive Intelligence
+
+- Expanded automatic selection from three to up to five qualified patterns, with an 80% minimum selection resolved rate.
+- Added confirmed production-outcome-driven re-evaluation, overlap-aware selection evidence and conservative production-aware ranking.
+- Added separate Shadow Intelligence workflows and outcome tracking.
+- Updated active pattern cards and network highlighting for all five selected patterns.
+- Live performance evaluation remains ongoing; no profitability or predictive accuracy claim is made.
+
 ## December 16, 2026 — Documentation revision
 
 Expanded product workflows, event semantics, relationship analysis, validation distinctions and signal lifecycle based on the supplied deployed-source snapshot. No engine release or new live capability is implied.

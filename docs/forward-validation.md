@@ -12,7 +12,9 @@ For each horizon and target, a positive outcome is an observed threshold crossin
 
 ## Signal engine
 
-SOLINTEL supports automatic Top 3 pattern selection and activation. When enabled, the engine reevaluates eligible out-of-sample patterns on an hourly schedule and updates the active set automatically, selecting up to three patterns that satisfy configured validation criteria. Manual activation remains available when automation is disabled. A new matching formation can enter a pending state while entry evidence is checked. Stale detections, missing entry or withdrawn evidence are distinguished from actionable records. Signal outcomes are tracked separately from discovery and validation. Optional Telegram delivery is implemented but requires configuration and activation; live notification delivery requires separate operational verification. No trade execution is provided.
+SOLINTEL supports adaptive selection of up to five qualified patterns. When enabled, the engine refreshes selection on its hourly schedule and re-evaluates candidates when confirmed production outcomes change. The current automatic policy uses a minimum 80% selection resolved rate for the 2x target within 60 minutes, alongside support and statistical confidence requirements. Fewer than five patterns may qualify. Forward validation, production outcomes, selection rate and ranking score are displayed separately. Confirmed live evidence can change eligibility and ranking; unresolved observations are not automatically losses. Manual activation remains available when automation is disabled.
+
+A new matching formation can enter a pending state while entry evidence is checked. Stale detections, missing entry or withdrawn evidence are distinguished from actionable records. Optional Telegram delivery requires configuration and separate operational verification. No trade execution is provided. The 80% threshold is a selection criterion, not an achieved live hit rate or a return guarantee. See [Adaptive selection](adaptive-selection.md).
 
 ## Limitations
 

@@ -13,3 +13,7 @@ A participant is an actor together with its event type: a wallet buy and wallet 
 ## Statistical methodology
 
 For each horizon and target, a positive outcome is an observed threshold crossing after entry. A mature non-hit is negative only with adequate observation coverage; otherwise it is unknown. An unfinished non-hit is immature. Resolved rate is positives divided by positives plus negatives; the mature lower-bound rate includes unknown mature observations in its denominator. For example, 12 positives, 8 negatives and 5 unknown mature outcomes give 60% resolved and 48% mature lower bound. Wilson 95% intervals describe uncertainty, not a guarantee. Inspect support, coverage, entry market cap, sampled peak, drawdown and time to threshold. Overlapping cohorts, selection and multiple comparisons limit inference. Sampled market-cap multiples are not realized returns.
+
+## Active patterns and neural graph
+
+The overview highlights selected participants and published connections where present in the bounded graph. Ambient animation is illustrative. Up to five active pattern cards show forward, production, selection and ranking metrics separately, with available counts, entry market cap and 2x–5x outcomes. See [Adaptive selection](adaptive-selection.md).

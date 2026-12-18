@@ -20,7 +20,17 @@ Retrospective validation freezes candidates from an earlier chronological popula
 
 ## Signal engine
 
-SOLINTEL supports automatic Top 3 pattern selection and activation. When enabled, the engine reevaluates eligible out-of-sample patterns on an hourly schedule and updates the active set automatically, selecting up to three patterns that satisfy configured validation criteria. Manual activation remains available when automation is disabled. A new matching formation can enter a pending state while entry evidence is checked. Stale detections, missing entry or withdrawn evidence are distinguished from actionable records. Signal outcomes are tracked separately from discovery and validation. Optional Telegram delivery is implemented but requires configuration and activation; live notification delivery requires separate operational verification. No trade execution is provided.
+SOLINTEL supports adaptive selection of up to five qualified patterns. When enabled, the engine refreshes selection on its hourly schedule and re-evaluates candidates when confirmed production outcomes change. The current automatic policy uses a minimum 80% selection resolved rate for the 2x target within 60 minutes, alongside support and statistical confidence requirements. Fewer than five patterns may qualify. Forward validation, production outcomes, selection rate and ranking score are displayed separately. Confirmed live evidence can change eligibility and ranking; unresolved observations are not automatically losses. Manual activation remains available when automation is disabled.
+
+A new matching formation can enter a pending state while entry evidence is checked. Stale detections, missing entry or withdrawn evidence are distinguished from actionable records. Optional Telegram delivery requires configuration and separate operational verification. No trade execution is provided. The 80% threshold is a selection criterion, not an achieved live hit rate or a return guarantee. See [Adaptive selection](docs/adaptive-selection.md).
+
+## Shadow Intelligence
+
+A parallel research workspace evaluates Telegram & DEX and Smart Wallet & Telegram patterns separately from production selection. It maintains independent signal records and outcome tracking across 15-minute, 1-hour, 6-hour and 24-hour horizons and 2x–5x targets. Shadow results are not production results and do not automatically activate a production pattern. See [Shadow Intelligence](docs/shadow-intelligence.md).
+
+## Neural Intelligence
+
+The interactive network graph visualizes published participant relationships and highlights the currently selected patterns where their participants and connections are present. Ambient motion is illustrative, not live trading activity. Active pattern cards distinguish forward, production and selection metrics, and show available outcome counts and entry market-cap statistics.
 
 ## API and roadmap
 
@@ -32,6 +42,8 @@ Market and Network Intelligence have application read interfaces. A supported ex
 - [Market Intelligence](docs/market-intelligence.md)
 - [Network Intelligence](docs/network-intelligence.md)
 - [Forward validation](docs/forward-validation.md)
+- [Adaptive selection](docs/adaptive-selection.md)
+- [Shadow Intelligence](docs/shadow-intelligence.md)
 - [API roadmap](docs/api-roadmap.md)
 
 ## Source policy
