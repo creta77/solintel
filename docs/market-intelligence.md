@@ -4,7 +4,7 @@
 
 ## Market Intelligence
 
-Discover tracks tokens associated with monitored events. Telegram Calls records community calls; Smart Wallets separates buys and sells; Cluster Wallets records first-buy activity and related wallet context. DEX Paid and DEX Boost are distinct promotion events, not proof of quality. Developer Live shows observed developer buys, sells, completion and migration, with attribution and market-cap evidence where available. Wallet profiles and trade histories distinguish collected trades from provider-reported statistics. Token context includes available security, holder and creator information. Compare the sampled USD market-cap chart and event markers with the external chart. Event market cap may be a prior or later observation; missing evidence is not fabricated. Coverage is limited to monitored sources and tokens.
+Discover tracks tokens associated with monitored events. Telegram Calls records community calls; Smart Wallets separates observed provider-labeled buys and sells. DEX Paid and DEX Boost are distinct promotion events, not proof of quality. Developer Live shows observed developer buys, sells, completion and migration, with attribution and market-cap evidence where available. Wallet profiles and trade histories distinguish collected trades from provider-reported statistics. Token context includes available security, holder and creator information. Compare the sampled USD market-cap chart and event markers with the external chart. Event market cap may be a prior or later observation; missing evidence is not fabricated. Coverage is limited to monitored sources and tokens.
 
 ## Quick start
 

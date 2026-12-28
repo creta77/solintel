@@ -1,11 +1,7 @@
-# API roadmap
+# Commercial API roadmap
 
-[Website](https://solintel.org/) · [Market Intelligence](https://app.solintel.org/) · [Network Intelligence](https://app.solintel.org/network/) · [Documentation](https://solintel.org/docs/)
+Market and Network Intelligence have application read interfaces. A supported commercial developer API is planned, with potential access to monitored token evidence, community-call history, relationship intelligence and permitted signal or outcome summaries.
 
-## API and roadmap
+Planned controls include authentication, scoped access, quotas, versioned contracts and bounded read-oriented requests. External access must not expose internal storage, proprietary rules or unrestricted research execution. Data redistribution is subject to provider rights and applicable terms.
 
-Market and Network Intelligence have application read interfaces. A supported external developer API, authentication, quotas, versioned schemas and SDKs remain future work. Advanced AI training, inference and predictive products are not part of the current implementation. No release date or commercial access terms are announced.
-
-## Architecture
-
-Collection records monitored events and market observations with time and provenance. Market Intelligence exposes current observations and evidence. A separate analytical layer derives participant and relationship outcomes, refreshes results incrementally, discovers patterns and maintains validation and signal records. Collection and analysis are distinct responsibilities; delayed updates and incomplete coverage can affect freshness. Public interfaces are read-oriented; internal implementation, credentials and storage are proprietary.
+Endpoints, pricing, SDKs, availability and service commitments are not yet announced. See [MCP roadmap](mcp-roadmap.md).

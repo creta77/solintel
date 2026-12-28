@@ -1,5 +1,12 @@
 # Changelog
 
+## December 27, 2026 — Documentation V2
+
+- Documented the transition toward on-demand research and independent registered-pattern evaluation.
+- Updated Shadow categories and introduced the planned Pre-LIVE Validation name.
+- Added planned token access, Premium Membership, 30% net membership revenue buyback and burn, commercial API and MCP policies.
+- Earlier entries describe historical configurations, not current operating guarantees. This documentation revision does not certify a new engine release or completed stabilization.
+
 ## December 18, 2026 — Adaptive Intelligence
 
 - Expanded automatic selection from three to up to five qualified patterns, with an 80% minimum selection resolved rate.

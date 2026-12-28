@@ -2,18 +2,27 @@
 
 [Website](https://solintel.org/) · [Market Intelligence](https://app.solintel.org/) · [Network Intelligence](https://app.solintel.org/network/) · [Documentation](https://solintel.org/docs/)
 
-## Architecture
+## Responsibilities
 
-Collection records monitored events and market observations with time and provenance. Market Intelligence exposes current observations and evidence. A separate analytical layer derives participant and relationship outcomes, refreshes results incrementally, discovers patterns and maintains validation and signal records. Collection and analysis are distinct responsibilities; delayed updates and incomplete coverage can affect freshness. Public interfaces are read-oriented; internal implementation, credentials and storage are proprietary.
+Collection records monitored events and market observations with time and provenance. Market Intelligence exposes observations and evidence. Network Intelligence derives participant and relationship context. Collection and analysis remain distinct responsibilities.
 
-## Continuous intelligence loop
+## Current development direction
 
-Monitored events → incremental evidence → pattern discovery → forward validation → qualified selection → live signal outcomes → re-evaluation. Hourly refresh remains in place; confirmed outcome changes can trigger selection between refreshes. Compatible retained patterns preserve their activation boundary. Shadow Intelligence runs a separate evaluation workflow. See [Adaptive selection](adaptive-selection.md) and [Shadow Intelligence](shadow-intelligence.md).
+```mermaid
+flowchart TD
+ C[Market collection] --> M[Market Intelligence]
+ C --> N[Network Intelligence]
+ C --> R[On-demand historical research]
+ R --> P[Passive pattern library]
+ P --> S[Registered pattern evaluation]
+ C --> S
+ S --> O[Signals and outcomes]
+ O --> H[Shadow Intelligence]
+ O --> V[Pre-LIVE Validation]
+```
 
-## Quick start
+Research is performed when needed rather than continuously rediscovering and validating every candidate. Registered-pattern evaluation consumes new evidence incrementally. Existing pattern definitions, signals and outcome statistics are preserved. The diagram describes the intended separation, not a certification of every deployed component.
 
-Open Market Intelligence, select a token and inspect its event timeline, sampled market-cap chart and context. Follow a wallet or developer to inspect its observed history. In Network Intelligence, select a participant, horizon and target; compare individual results with supported combinations, ordered sequences and timing conditions. Inspect the underlying token evidence and validation status before interpreting any signal.
+Planned membership and commercial interfaces will enforce access independently of the core research and collection systems. Internal implementation, credentials and storage remain proprietary.
 
-## Limitations
-
-Source coverage, replay availability, sampling gaps, delayed observations and changing markets limit conclusions. Market-cap observations are not executable prices. Wallet labels and clusters do not establish ownership; developer completion and migration do not certify safety. Security and holder data may be stale or missing. The platform does not guarantee complete chain coverage or instantaneous analysis.
+See [Forward validation](forward-validation.md) and [Pattern selection](adaptive-selection.md).
