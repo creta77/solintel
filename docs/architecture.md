@@ -2,11 +2,11 @@
 
 [Website](https://solintel.org/) · [Market Intelligence](https://app.solintel.org/) · [Network Intelligence](https://app.solintel.org/network/) · [Documentation](https://solintel.org/docs/)
 
-## Responsibilities
+## Collection and intelligence
 
-Collection records monitored events and market observations with time and provenance. Market Intelligence exposes observations and evidence. Network Intelligence derives participant and relationship context. Collection and analysis remain distinct responsibilities.
+Collection records monitored events and market observations with time and provenance. Market Intelligence exposes observations and evidence. Network Intelligence derives participant and relationship context.
 
-## Current development direction
+## Research and signal workflows
 
 ```mermaid
 flowchart TD
@@ -14,15 +14,19 @@ flowchart TD
  C --> N[Network Intelligence]
  C --> R[On-demand historical research]
  R --> P[Passive pattern library]
- P --> S[Registered pattern evaluation]
- C --> S
- S --> O[Signals and outcomes]
- O --> H[Shadow Intelligence]
- O --> V[Pre-LIVE Validation]
+ P --> H[Shadow Dynamic Ranking]
+ P --> V[Pre-LIVE registered patterns]
+ C --> H
+ C --> V
+ H --> O[Shadow signals and outcomes]
+ V --> Q[Pre-LIVE signals and outcomes]
+ O --> H
 ```
 
-Research is performed when needed rather than continuously rediscovering and validating every candidate. Registered-pattern evaluation consumes new evidence incrementally. Existing pattern definitions, signals and outcome statistics are preserved. The diagram describes the intended separation, not a certification of every deployed component.
+Shadow Intelligence uses Dynamic Ranking to prioritize eligible Event Only and Event+Metric patterns under their respective configured policies. Pre-LIVE Validation matches a registered set of behavioral patterns against new evidence without ranking-driven replacement. Both workflows track entry evidence and subsequent outcomes independently.
 
-Planned membership and commercial interfaces will enforce access independently of the core research and collection systems. Internal implementation, credentials and storage remain proprietary.
+On-demand historical research preserves findings in the Pattern Library without requiring continuous discovery of new candidates. The diagram describes logical responsibilities, not physical service boundaries or a certification of runtime readiness.
 
-See [Forward validation](forward-validation.md) and [Pattern selection](adaptive-selection.md).
+Planned membership and commercial interfaces enforce access independently of core collection and research responsibilities. Internal implementation, credentials and storage remain proprietary.
+
+See [Forward validation](forward-validation.md) and [Dynamic Ranking and Pattern Selection](adaptive-selection.md).

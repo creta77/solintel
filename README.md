@@ -8,12 +8,12 @@ SOLINTEL is a Solana market observation and evidence-based intelligence platform
 
 - **Market Intelligence:** monitored token events, community calls, wallet and developer activity, market-cap observations and token context.
 - **Network Intelligence:** participant relationships, ordered sequences, timing, group behavior and interactive network visualization.
-- **Shadow Intelligence:** separate Event Only and Event+Metric signal evaluation and outcome tracking.
+- **Shadow Intelligence:** Dynamic Ranking of eligible registered Event Only and Event+Metric patterns, signal evaluation and outcome tracking.
 - **Pre-LIVE Validation:** the planned public name for the Dynamic Pattern Signal evaluation workflow. Operational stabilization is ongoing; this is not a claim of production trading readiness.
 
 ## Research and signal architecture
 
-The development direction separates ongoing collection, on-demand historical research, a passive pattern library and incremental signal evaluation. Registered patterns are evaluated against new evidence. Historical, Forward and Combined WR describe distinct evidence populations; they are not investment returns. Shadow and Dynamic Pattern evaluation remain separate.
+The architecture separates ongoing collection, on-demand historical research, a passive pattern library and incremental signal evaluation. Registered patterns are evaluated against new evidence. Historical, Forward and Combined WR describe distinct evidence populations; they are not investment returns. Shadow prioritizes eligible patterns through Dynamic Ranking; Pre-LIVE Validation matches a registered set of behavioral patterns against changing network and market conditions.
 
 ## Planned $SOLINTEL utility
 
@@ -42,7 +42,7 @@ Planned read-oriented intelligence services for developers, trading systems and 
 - [Network Intelligence](docs/network-intelligence.md)
 - [Group Intelligence](docs/group-intelligence.md)
 - [Forward validation](docs/forward-validation.md)
-- [Pattern selection policy](docs/adaptive-selection.md)
+- [Dynamic Ranking and Pattern Selection](docs/adaptive-selection.md)
 - [Shadow Intelligence](docs/shadow-intelligence.md)
 - [Pre-LIVE Validation](docs/pre-live-validation.md)
 - [Token utility](docs/token-utility.md)

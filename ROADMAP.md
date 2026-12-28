@@ -15,6 +15,6 @@ Market Intelligence and Network Intelligence are deployed. Shadow and Dynamic Pa
 7. Develop a supported commercial API.
 8. Develop MCP access for AI agents through controlled interfaces.
 
-The research direction is on-demand historical analysis and incremental registered-pattern evaluation, preserving existing evidence and outcome records. No release dates, membership prices or external API contracts are announced.
+The research direction is on-demand historical analysis, Shadow Dynamic Ranking and incremental registered-pattern matching for Pre-LIVE Validation, preserving existing evidence and outcome records. No release dates, membership prices or external API contracts are announced.
 
 See [Token utility](docs/token-utility.md), [Premium Membership](docs/premium-membership.md), [Buyback & Burn](docs/buyback-and-burn.md), [API](docs/api-roadmap.md) and [MCP](docs/mcp-roadmap.md).

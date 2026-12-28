@@ -1,5 +1,10 @@
 # Changelog
 
+## December 27, 2026 — Documentation V2 Corrective01
+
+- Clarified Shadow Dynamic Ranking and its distinction from Pre-LIVE registered-pattern matching across public documentation.
+- Documentation-only revision; no runtime or membership policy changes.
+
 ## December 27, 2026 — Documentation V2
 
 - Documented the transition toward on-demand research and independent registered-pattern evaluation.
