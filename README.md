@@ -15,6 +15,16 @@ SOLINTEL is a Solana market observation and evidence-based intelligence platform
 
 The architecture separates ongoing collection, on-demand historical research, a passive pattern library and incremental signal evaluation. Registered patterns are evaluated against new evidence. Historical, Forward and Combined WR describe distinct evidence populations; they are not investment returns. Shadow prioritizes eligible patterns through Dynamic Ranking; Pre-LIVE Validation matches a registered set of behavioral patterns against changing network and market conditions.
 
+## Dynamic Group Behavioral Tracking
+
+SOLINTEL continuously evaluates the evolving behavioral characteristics of monitored groups across its intelligence network. Rather than treating groups as static entities, SOLINTEL maintains dynamic behavioral profiles that reflect changes in observed activity over time.
+
+These profiles contribute to real-time pattern recognition and signal qualification, enabling intelligence beyond fixed group identities and predefined combinations.
+
+**SOLINTEL recognizes evolving behavior, not just recurring patterns.**
+
+The underlying behavioral metrics, evaluation methodologies and qualification mechanisms remain proprietary.
+
 ## Planned $SOLINTEL utility
 
 | Access | Required holdings |
